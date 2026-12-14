@@ -1,0 +1,327 @@
+[
+  {
+    "run_id": "run_20261214_160709_026",
+    "timestamp": "2026-12-14T16:07:09",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 2849,
+      "duplicates_dropped": 102,
+      "missing_ts_dropped": 100,
+      "invalid_eta_fixed": 127,
+      "missing_fare_imputed": 86,
+      "clean_rows": 2647
+    }
+  },
+  {
+    "run_id": "run_20261214_160714_026",
+    "timestamp": "2026-12-14T16:07:14",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 2895,
+      "duplicates_dropped": 105,
+      "missing_ts_dropped": 102,
+      "invalid_eta_fixed": 131,
+      "missing_fare_imputed": 86,
+      "clean_rows": 2688
+    }
+  },
+  {
+    "run_id": "run_20261214_160719_026",
+    "timestamp": "2026-12-14T16:07:19",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 2935,
+      "duplicates_dropped": 106,
+      "missing_ts_dropped": 103,
+      "invalid_eta_fixed": 132,
+      "missing_fare_imputed": 86,
+      "clean_rows": 2726
+    }
+  },
+  {
+    "run_id": "run_20261214_160724_026",
+    "timestamp": "2026-12-14T16:07:24",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 2983,
+      "duplicates_dropped": 107,
+      "missing_ts_dropped": 106,
+      "invalid_eta_fixed": 134,
+      "missing_fare_imputed": 86,
+      "clean_rows": 2770
+    }
+  },
+  {
+    "run_id": "run_20261214_160729_026",
+    "timestamp": "2026-12-14T16:07:29",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3034,
+      "duplicates_dropped": 109,
+      "missing_ts_dropped": 109,
+      "invalid_eta_fixed": 138,
+      "missing_fare_imputed": 88,
+      "clean_rows": 2816
+    }
+  },
+  {
+    "run_id": "run_20261214_160734_026",
+    "timestamp": "2026-12-14T16:07:34",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3072,
+      "duplicates_dropped": 109,
+      "missing_ts_dropped": 112,
+      "invalid_eta_fixed": 139,
+      "missing_fare_imputed": 92,
+      "clean_rows": 2851
+    }
+  },
+  {
+    "run_id": "run_20261214_160740_026",
+    "timestamp": "2026-12-14T16:07:40",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3123,
+      "duplicates_dropped": 115,
+      "missing_ts_dropped": 112,
+      "invalid_eta_fixed": 141,
+      "missing_fare_imputed": 95,
+      "clean_rows": 2896
+    }
+  },
+  {
+    "run_id": "run_20261214_160744_026",
+    "timestamp": "2026-12-14T16:07:44",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3179,
+      "duplicates_dropped": 118,
+      "missing_ts_dropped": 112,
+      "invalid_eta_fixed": 144,
+      "missing_fare_imputed": 98,
+      "clean_rows": 2949
+    }
+  },
+  {
+    "run_id": "run_20261214_160806_026",
+    "timestamp": "2026-12-14T16:08:06",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3222,
+      "duplicates_dropped": 119,
+      "missing_ts_dropped": 115,
+      "invalid_eta_fixed": 145,
+      "missing_fare_imputed": 100,
+      "clean_rows": 2988
+    }
+  },
+  {
+    "run_id": "run_20261214_160826_026",
+    "timestamp": "2026-12-14T16:08:26",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3279,
+      "duplicates_dropped": 123,
+      "missing_ts_dropped": 116,
+      "invalid_eta_fixed": 146,
+      "missing_fare_imputed": 104,
+      "clean_rows": 3040
+    }
+  },
+  {
+    "run_id": "run_20261214_160829_026",
+    "timestamp": "2026-12-14T16:08:29",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3327,
+      "duplicates_dropped": 124,
+      "missing_ts_dropped": 121,
+      "invalid_eta_fixed": 149,
+      "missing_fare_imputed": 107,
+      "clean_rows": 3082
+    }
+  },
+  {
+    "run_id": "run_20261214_160834_026",
+    "timestamp": "2026-12-14T16:08:34",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3366,
+      "duplicates_dropped": 127,
+      "missing_ts_dropped": 123,
+      "invalid_eta_fixed": 149,
+      "missing_fare_imputed": 108,
+      "clean_rows": 3116
+    }
+  },
+  {
+    "run_id": "run_20261214_160839_026",
+    "timestamp": "2026-12-14T16:08:39",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3423,
+      "duplicates_dropped": 131,
+      "missing_ts_dropped": 125,
+      "invalid_eta_fixed": 150,
+      "missing_fare_imputed": 109,
+      "clean_rows": 3167
+    }
+  },
+  {
+    "run_id": "run_20261214_160844_026",
+    "timestamp": "2026-12-14T16:08:44",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3462,
+      "duplicates_dropped": 133,
+      "missing_ts_dropped": 126,
+      "invalid_eta_fixed": 150,
+      "missing_fare_imputed": 109,
+      "clean_rows": 3203
+    }
+  },
+  {
+    "run_id": "run_20261214_160849_026",
+    "timestamp": "2026-12-14T16:08:49",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3505,
+      "duplicates_dropped": 135,
+      "missing_ts_dropped": 132,
+      "invalid_eta_fixed": 152,
+      "missing_fare_imputed": 109,
+      "clean_rows": 3238
+    }
+  },
+  {
+    "run_id": "run_20261214_160854_026",
+    "timestamp": "2026-12-14T16:08:54",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3551,
+      "duplicates_dropped": 135,
+      "missing_ts_dropped": 136,
+      "invalid_eta_fixed": 152,
+      "missing_fare_imputed": 111,
+      "clean_rows": 3280
+    }
+  },
+  {
+    "run_id": "run_20261214_160859_026",
+    "timestamp": "2026-12-14T16:08:59",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3611,
+      "duplicates_dropped": 140,
+      "missing_ts_dropped": 137,
+      "invalid_eta_fixed": 152,
+      "missing_fare_imputed": 114,
+      "clean_rows": 3334
+    }
+  },
+  {
+    "run_id": "run_20261214_160904_026",
+    "timestamp": "2026-12-14T16:09:04",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3664,
+      "duplicates_dropped": 141,
+      "missing_ts_dropped": 140,
+      "invalid_eta_fixed": 160,
+      "missing_fare_imputed": 117,
+      "clean_rows": 3383
+    }
+  },
+  {
+    "run_id": "run_20261214_160909_026",
+    "timestamp": "2026-12-14T16:09:09",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3716,
+      "duplicates_dropped": 142,
+      "missing_ts_dropped": 142,
+      "invalid_eta_fixed": 160,
+      "missing_fare_imputed": 120,
+      "clean_rows": 3432
+    }
+  },
+  {
+    "run_id": "run_20261214_160914_026",
+    "timestamp": "2026-12-14T16:09:14",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3768,
+      "duplicates_dropped": 145,
+      "missing_ts_dropped": 149,
+      "invalid_eta_fixed": 162,
+      "missing_fare_imputed": 120,
+      "clean_rows": 3474
+    }
+  },
+  {
+    "run_id": "run_20261214_160919_026",
+    "timestamp": "2026-12-14T16:09:19",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3814,
+      "duplicates_dropped": 146,
+      "missing_ts_dropped": 152,
+      "invalid_eta_fixed": 164,
+      "missing_fare_imputed": 120,
+      "clean_rows": 3516
+    }
+  },
+  {
+    "run_id": "run_20261214_160924_026",
+    "timestamp": "2026-12-14T16:09:24",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3859,
+      "duplicates_dropped": 147,
+      "missing_ts_dropped": 155,
+      "invalid_eta_fixed": 167,
+      "missing_fare_imputed": 122,
+      "clean_rows": 3557
+    }
+  },
+  {
+    "run_id": "run_20261214_161006_026",
+    "timestamp": "2026-12-14T16:10:06",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3898,
+      "duplicates_dropped": 149,
+      "missing_ts_dropped": 155,
+      "invalid_eta_fixed": 167,
+      "missing_fare_imputed": 125,
+      "clean_rows": 3594
+    }
+  },
+  {
+    "run_id": "run_20261214_161026_026",
+    "timestamp": "2026-12-14T16:10:26",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3900,
+      "duplicates_dropped": 149,
+      "missing_ts_dropped": 155,
+      "invalid_eta_fixed": 167,
+      "missing_fare_imputed": 125,
+      "clean_rows": 3596
+    }
+  },
+  {
+    "run_id": "run_20261214_161106_026",
+    "timestamp": "2026-12-14T16:11:06",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3943,
+      "duplicates_dropped": 150,
+      "missing_ts_dropped": 157,
+      "invalid_eta_fixed": 168,
+      "missing_fare_imputed": 126,
+      "clean_rows": 3636
+    }
+  }
+]

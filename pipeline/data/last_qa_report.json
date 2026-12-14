@@ -1,0 +1,8 @@
+{
+  "raw_rows": 3943,
+  "duplicates_dropped": 150,
+  "missing_ts_dropped": 157,
+  "invalid_eta_fixed": 168,
+  "missing_fare_imputed": 126,
+  "clean_rows": 3636
+}

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HyperRide Pulse — Marketplace Diagnostics &amp; Intelligence</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">⚡</div>
+        <div>
+          <h1>HyperRide Pulse</h1>
+          <p class="subtitle">BI &amp; Operations Analytics • Two-Wheeler Marketplace Diagnostics</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="filter-group">
+          <label for="cityFilter">City</label>
+          <select id="cityFilter">
+            <option value="bengaluru">Bengaluru</option>
+            <option value="hyderabad">Hyderabad</option>
+            <option value="delhi_ncr">Delhi NCR</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="timeSliceFilter">Time Slice</label>
+          <select id="timeSliceFilter">
+            <option value="peak_am">Peak AM (8–11 AM)</option>
+            <option value="midday">Midday (11 AM–4 PM)</option>
+            <option value="peak_pm">Peak PM (5–9 PM)</option>
+            <option value="late_night">Late Night (9 PM–1 AM)</option>
+          </select>
+        </div>
+        <div class="live-pill">
+          <span class="pulse-dot"></span>
+          <span>Live Telemetry</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="tab-nav" role="tablist">
+      <button class="tab-btn active" data-tab="exec">1. Executive Control</button>
+      <button class="tab-btn" data-tab="funnel">2. Funnel &amp; Cancellations</button>
+      <button class="tab-btn" data-tab="h3">3. H3 Spatial Hex-Grid</button>
+      <button class="tab-btn" data-tab="captain">4. Captain Economics &amp; Churn</button>
+      <button class="tab-btn" data-tab="sandbox">5. Policy Sandbox (Switchback)</button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- TAB 1: EXECUTIVE OPERATIONS CONTROL -->
+      <section id="tab-exec" class="tab-panel active">
+        <div class="section-header">
+          <div>
+            <h2>Executive Operations Control</h2>
+            <p class="muted">North Star &amp; Guardrail metrics with benchmark thresholds and live anomaly alerts.</p>
+          </div>
+          <span class="analyst-tag">Analyst Lens: Marketplace Health</span>
+        </div>
+
+        <div class="kpi-grid" id="execKpiGrid"></div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3>Hourly Supply vs. Demand &amp; Completion Rate</h3>
+              <span class="badge">24h Telemetry</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="execHourlyChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Live Operational Alerts</h3>
+              <span class="badge warn">Auto-Detected</span>
+            </div>
+            <div id="execAlertsList" class="alerts-list"></div>
+          </div>
+        </div>
+
+        <div class="card mt-16">
+          <div class="card-header">
+            <h3>Guardrail Recommendations &amp; Action Plan</h3>
+            <span class="badge">How to Hit Targets &amp; Capture Upside</span>
+          </div>
+          <div id="execRecommendations" class="alerts-list"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: CONVERSION & CANCELLATION FUNNEL DIAGNOSTICS -->
+      <section id="tab-funnel" class="tab-panel">
+        <div class="section-header">
+          <div>
+            <h2>Conversion &amp; Cancellation Funnel Diagnostics</h2>
+            <p class="muted">Event pipeline drop-off, dual-sided cancellation attribution (Captain vs. Rider), and ETA sensitivity.</p>
+          </div>
+          <span class="analyst-tag">Analyst Lens: Root-Cause Drop-off</span>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3>Ride Request Funnel</h3>
+              <span class="badge">Search → Completed</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="funnelChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Cancellation Attribution (Captain vs. Rider)</h3>
+              <span class="badge">Pre-Assignment vs. En-Route</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="cancelBreakdownChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mt-16">
+          <div class="card-header">
+            <h3>ETA-Sensitivity Elasticity Curve (Drop-off Tipping Point)</h3>
+            <span class="badge warn">Tipping Point: ~6.5 min</span>
+          </div>
+          <div class="chart-wrap short">
+            <canvas id="etaElasticityChart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: HYPERLOCAL GEOSPATIAL / H3 HEX-BINNING SIMULATOR -->
+      <section id="tab-h3" class="tab-panel">
+        <div class="section-header">
+          <div>
+            <h2>Hyperlocal H3 Spatial Hex-Grid (Res 8/9)</h2>
+            <p class="muted">Micro-cluster supply-demand ratios, dispatch stress scores, and 1-click repositioning triggers.</p>
+          </div>
+          <span class="analyst-tag">Analyst Lens: Geospatial Imbalance</span>
+        </div>
+
+        <div class="grid-2-wide">
+          <div class="card">
+            <div class="card-header">
+              <h3>City Micro-Clusters (Click a Hex to Inspect)</h3>
+              <div class="legend-inline">
+                <span class="leg"><i class="dot ok"></i>Balanced</span>
+                <span class="leg"><i class="dot mid"></i>Tight</span>
+                <span class="leg"><i class="dot bad"></i>Deficit</span>
+              </div>
+            </div>
+            <div id="hexGridContainer" class="hex-grid-container"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Cluster Telemetry &amp; Action</h3>
+              <span class="badge" id="selectedHexBadge">Select a Hex</span>
+            </div>
+            <div id="hexDetailPanel" class="hex-detail-panel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: CAPTAIN ECONOMICS & RETENTION HUB -->
+      <section id="tab-captain" class="tab-panel">
+        <div class="section-header">
+          <div>
+            <h2>Captain Economics &amp; Retention Hub</h2>
+            <p class="muted">Net take-home waterfall (fuel &amp; deadhead mileage) and survival cohort churn diagnostics.</p>
+          </div>
+          <span class="analyst-tag">Analyst Lens: Unit Economics &amp; Churn</span>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3>Captain Hourly Net Take-Home Waterfall (₹/hr)</h3>
+              <span class="badge">Gross → Net</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="captainWaterfallChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Captain Cohort Retention Curve (Day 7 / 30 / 90)</h3>
+              <span class="badge warn">Churn Signal: &gt;15m Unpaid Transit</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="cohortRetentionChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: MARKETPLACE POLICY SANDBOX (SWITCHBACK SIMULATOR) -->
+      <section id="tab-sandbox" class="tab-panel">
+        <div class="section-header">
+          <div>
+            <h2>Marketplace Policy Sandbox (Switchback Simulator)</h2>
+            <p class="muted">Test surge multipliers, milestone bonuses, and dispatch radii before nationwide rollout.</p>
+          </div>
+          <span class="analyst-tag">Analyst Lens: Experimentation &amp; A/B</span>
+        </div>
+
+        <div class="grid-2-wide">
+          <div class="card">
+            <div class="card-header">
+              <h3>Policy Levers</h3>
+              <button id="resetSandboxBtn" class="btn-secondary">Reset Baseline</button>
+            </div>
+            <div class="sliders-stack">
+              <div class="slider-row">
+                <div class="slider-label">
+                  <span>Surge Multiplier</span>
+                  <strong id="surgeVal">1.20x</strong>
+                </div>
+                <input type="range" id="surgeSlider" min="1.0" max="2.2" step="0.05" value="1.2" />
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-label">
+                  <span>Captain Milestone Bonus (per 10 rides)</span>
+                  <strong id="bonusVal">₹120</strong>
+                </div>
+                <input type="range" id="bonusSlider" min="0" max="300" step="10" value="120" />
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-label">
+                  <span>Max Dispatch Radius</span>
+                  <strong id="radiusVal">2.0 km</strong>
+                </div>
+                <input type="range" id="radiusSlider" min="0.8" max="4.0" step="0.2" value="2.0" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Predicted Switchback Impact</h3>
+              <span class="badge">vs. Baseline</span>
+            </div>
+            <div id="sandboxImpactGrid" class="impact-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="pipeline_tab.js"></script>
+  <script src="export_brief.js"></script>
+  <script src="rbac.js"></script>
+</body>
+</html>
