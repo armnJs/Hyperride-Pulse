@@ -1,70 +1,5 @@
 [
   {
-    "run_id": "run_20261214_160709_026",
-    "timestamp": "2026-12-14T16:07:09",
-    "mode": "organic",
-    "qa_stats": {
-      "raw_rows": 2849,
-      "duplicates_dropped": 102,
-      "missing_ts_dropped": 100,
-      "invalid_eta_fixed": 127,
-      "missing_fare_imputed": 86,
-      "clean_rows": 2647
-    }
-  },
-  {
-    "run_id": "run_20261214_160714_026",
-    "timestamp": "2026-12-14T16:07:14",
-    "mode": "organic",
-    "qa_stats": {
-      "raw_rows": 2895,
-      "duplicates_dropped": 105,
-      "missing_ts_dropped": 102,
-      "invalid_eta_fixed": 131,
-      "missing_fare_imputed": 86,
-      "clean_rows": 2688
-    }
-  },
-  {
-    "run_id": "run_20261214_160719_026",
-    "timestamp": "2026-12-14T16:07:19",
-    "mode": "organic",
-    "qa_stats": {
-      "raw_rows": 2935,
-      "duplicates_dropped": 106,
-      "missing_ts_dropped": 103,
-      "invalid_eta_fixed": 132,
-      "missing_fare_imputed": 86,
-      "clean_rows": 2726
-    }
-  },
-  {
-    "run_id": "run_20261214_160724_026",
-    "timestamp": "2026-12-14T16:07:24",
-    "mode": "organic",
-    "qa_stats": {
-      "raw_rows": 2983,
-      "duplicates_dropped": 107,
-      "missing_ts_dropped": 106,
-      "invalid_eta_fixed": 134,
-      "missing_fare_imputed": 86,
-      "clean_rows": 2770
-    }
-  },
-  {
-    "run_id": "run_20261214_160729_026",
-    "timestamp": "2026-12-14T16:07:29",
-    "mode": "organic",
-    "qa_stats": {
-      "raw_rows": 3034,
-      "duplicates_dropped": 109,
-      "missing_ts_dropped": 109,
-      "invalid_eta_fixed": 138,
-      "missing_fare_imputed": 88,
-      "clean_rows": 2816
-    }
-  },
-  {
     "run_id": "run_20261214_160734_026",
     "timestamp": "2026-12-14T16:07:34",
     "mode": "organic",
@@ -322,6 +257,71 @@
       "invalid_eta_fixed": 168,
       "missing_fare_imputed": 126,
       "clean_rows": 3636
+    }
+  },
+  {
+    "run_id": "run_20261214_161206_026",
+    "timestamp": "2026-12-14T16:12:06",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 3995,
+      "duplicates_dropped": 151,
+      "missing_ts_dropped": 159,
+      "invalid_eta_fixed": 169,
+      "missing_fare_imputed": 127,
+      "clean_rows": 3685
+    }
+  },
+  {
+    "run_id": "run_20261214_161306_026",
+    "timestamp": "2026-12-14T16:13:06",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 4051,
+      "duplicates_dropped": 153,
+      "missing_ts_dropped": 162,
+      "invalid_eta_fixed": 171,
+      "missing_fare_imputed": 130,
+      "clean_rows": 3736
+    }
+  },
+  {
+    "run_id": "run_20261214_161431_026",
+    "timestamp": "2026-12-14T16:14:31",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 4053,
+      "duplicates_dropped": 153,
+      "missing_ts_dropped": 162,
+      "invalid_eta_fixed": 171,
+      "missing_fare_imputed": 130,
+      "clean_rows": 3738
+    }
+  },
+  {
+    "run_id": "run_20261214_161738_026",
+    "timestamp": "2026-12-14T16:17:38",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 4055,
+      "duplicates_dropped": 153,
+      "missing_ts_dropped": 162,
+      "invalid_eta_fixed": 171,
+      "missing_fare_imputed": 130,
+      "clean_rows": 3740
+    }
+  },
+  {
+    "run_id": "run_20261214_162114_026",
+    "timestamp": "2026-12-14T16:21:14",
+    "mode": "organic",
+    "qa_stats": {
+      "raw_rows": 4057,
+      "duplicates_dropped": 153,
+      "missing_ts_dropped": 162,
+      "invalid_eta_fixed": 171,
+      "missing_fare_imputed": 130,
+      "clean_rows": 3742
     }
   }
 ]

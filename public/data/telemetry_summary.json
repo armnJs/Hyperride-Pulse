@@ -1,88 +1,88 @@
 {
-  "generated_at": "2026-12-14T16:11:06",
+  "generated_at": "2026-12-14T16:21:14",
   "cities": {
     "bengaluru": {
-      "total_rides": 1570,
-      "completed_rides": 953,
+      "total_rides": 1619,
+      "completed_rides": 983,
       "rcr_pct": 60.7,
-      "avg_eta_p_delta_min": 2.63,
-      "avg_completed_fare_inr": 142.29
+      "avg_eta_p_delta_min": 2.64,
+      "avg_completed_fare_inr": 142.7
     },
     "delhi_ncr": {
-      "total_rides": 953,
-      "completed_rides": 559,
-      "rcr_pct": 58.7,
-      "avg_eta_p_delta_min": 2.55,
-      "avg_completed_fare_inr": 142.82
+      "total_rides": 981,
+      "completed_rides": 571,
+      "rcr_pct": 58.2,
+      "avg_eta_p_delta_min": 2.58,
+      "avg_completed_fare_inr": 142.59
     },
     "hyderabad": {
-      "total_rides": 1113,
-      "completed_rides": 654,
-      "rcr_pct": 58.8,
-      "avg_eta_p_delta_min": 2.57,
-      "avg_completed_fare_inr": 137.96
+      "total_rides": 1142,
+      "completed_rides": 669,
+      "rcr_pct": 58.6,
+      "avg_eta_p_delta_min": 2.59,
+      "avg_completed_fare_inr": 138.43
     }
   },
   "clusters": {
     "Koramangala": {
       "city": "bengaluru",
-      "total_rides": 401,
-      "cancel_rate_pct": 28.9,
+      "total_rides": 415,
+      "cancel_rate_pct": 29.2,
       "avg_eta_p_delta_min": 2.5
     },
     "Connaught Place": {
       "city": "delhi_ncr",
-      "total_rides": 340,
-      "cancel_rate_pct": 31.8,
-      "avg_eta_p_delta_min": 2.54
+      "total_rides": 355,
+      "cancel_rate_pct": 32.4,
+      "avg_eta_p_delta_min": 2.59
     },
     "Indiranagar": {
       "city": "bengaluru",
-      "total_rides": 409,
-      "cancel_rate_pct": 28.4,
-      "avg_eta_p_delta_min": 2.73
+      "total_rides": 420,
+      "cancel_rate_pct": 28.1,
+      "avg_eta_p_delta_min": 2.75
     },
     "Noida Sec 62": {
       "city": "delhi_ncr",
-      "total_rides": 305,
-      "cancel_rate_pct": 32.5,
-      "avg_eta_p_delta_min": 2.52
+      "total_rides": 314,
+      "cancel_rate_pct": 32.8,
+      "avg_eta_p_delta_min": 2.55
     },
     "Bellandur": {
       "city": "bengaluru",
-      "total_rides": 352,
-      "cancel_rate_pct": 29.5,
-      "avg_eta_p_delta_min": 2.69
+      "total_rides": 364,
+      "cancel_rate_pct": 29.1,
+      "avg_eta_p_delta_min": 2.7
     },
     "ITPL": {
       "city": "bengaluru",
-      "total_rides": 408,
-      "cancel_rate_pct": 27.7,
-      "avg_eta_p_delta_min": 2.59
+      "total_rides": 420,
+      "cancel_rate_pct": 27.1,
+      "avg_eta_p_delta_min": 2.61
     },
     "Gachibowli": {
       "city": "hyderabad",
-      "total_rides": 364,
-      "cancel_rate_pct": 31.3,
+      "total_rides": 369,
+      "cancel_rate_pct": 31.7,
       "avg_eta_p_delta_min": 2.6
     },
     "CyberHub": {
       "city": "delhi_ncr",
-      "total_rides": 308,
-      "cancel_rate_pct": 29.2,
-      "avg_eta_p_delta_min": 2.6
+      "total_rides": 312,
+      "cancel_rate_pct": 29.8,
+      "avg_eta_p_delta_min": 2.59
     },
     "Madhapur": {
       "city": "hyderabad",
-      "total_rides": 405,
-      "cancel_rate_pct": 29.9,
-      "avg_eta_p_delta_min": 2.58
+      "total_rides": 413,
+      "cancel_rate_pct": 30.5,
+      "avg_eta_p_delta_min": 2.6
     },
     "HITEC City": {
       "city": "hyderabad",
-      "total_rides": 344,
-      "cancel_rate_pct": 32.0,
-      "avg_eta_p_delta_min": 2.51
+      "total_rides": 360,
+      "cancel_rate_pct": 31.4,
+      "avg_eta_p_delta_min": 2.55
     }
   }
 }

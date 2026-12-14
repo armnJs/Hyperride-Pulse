@@ -3635,3 +3635,109 @@ RIDE_13790,2026-12-09 08:24:10,hyderabad,8960a241a3fffff,HITEC City,CAP_1111,can
 RIDE_13791,2026-12-09 08:24:43,bengaluru,89618925a3fffff,Koramangala,CAP_1124,cancelled_captain,8.9,8.9,0.0,77.67,11.3,unfavorable_dest
 RIDE_13792,2026-12-09 08:25:19,hyderabad,8960a241a3fffff,HITEC City,CAP_1041,completed,4.5,6.8,2.3,193.34,17.4,none
 RIDE_13793,2026-12-09 08:27:23,delhi_ncr,893da112a3fffff,CyberHub,CAP_1097,completed,7.9,11.7,3.8,143.53,7.5,none
+RIDE_13794,2026-12-09 08:28:47,bengaluru,89618925b7fffff,Bellandur,UNASSIGNED,unfulfilled,5.3,9.0,3.7,155.87,0,none
+RIDE_13795,2026-12-09 08:30:16,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1111,cancelled_captain,9.8,12.9,3.1,160.8,4.5,rider_changed_mind
+RIDE_13796,2026-12-09 08:31:23,bengaluru,89618925c3fffff,ITPL,CAP_1022,completed,7.5,10.8,3.3,40.86,12.5,none
+RIDE_13797,2026-12-09 08:31:57,hyderabad,8960a241a3fffff,HITEC City,CAP_1038,cancelled_captain,6.9,12.5,5.6,212.26,6.4,unfavorable_dest
+RIDE_13798,2026-12-09 08:32:00,bengaluru,89618925a3fffff,Koramangala,CAP_1174,completed,5.4,7.9,2.5,49.34,7.8,none
+RIDE_13799,2026-12-09 08:35:03,bengaluru,89618925c3fffff,ITPL,UNASSIGNED,unfulfilled,5.1,5.1,0.0,189.9,0,none
+RIDE_13800,2026-12-09 08:37:08,hyderabad,8960a241a3fffff,HITEC City,UNASSIGNED,unfulfilled,4.5,7.2,2.7,53.56,0,none
+RIDE_13801,2026-12-09 08:38:18,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1047,completed,8.3,13.6,5.3,198.98,13.9,none
+RIDE_13802,2026-12-09 08:39:06,bengaluru,89618925c3fffff,ITPL,CAP_1057,completed,8.0,12.7,4.7,180.2,18.1,none
+RIDE_13803,2026-12-09 08:40:00,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1044,completed,8.3,9.4,1.1,157.55,8.7,none
+RIDE_13804,2026-12-09 08:42:00,hyderabad,8960a241a3fffff,HITEC City,CAP_1059,completed,4.8,9.3,4.5,234.24,12.9,none
+RIDE_13805,2026-12-09 08:42:58,hyderabad,8960a241c3fffff,Madhapur,UNASSIGNED,cancelled_captain,8.0,10.6,2.6,77.0,0,N/A
+RIDE_13806,2026-12-09 08:43:40,bengaluru,89618925b7fffff,Bellandur,CAP_1080,cancelled_rider,5.5,8.7,3.2,89.68,19.0,rider_changed_mind
+RIDE_13807,2026-12-09 08:45:21,hyderabad,8960a241a3fffff,HITEC City,UNASSIGNED,cancelled_captain,6.6,8.3,1.7,50.76,0,high_eta
+RIDE_13808,2026-12-09 08:47:15,bengaluru,89618925c3fffff,ITPL,CAP_1139,completed,4.3,5.7,1.4,213.35,12.5,none
+RIDE_13809,2026-12-09 08:48:25,bengaluru,89618925b7fffff,Bellandur,UNASSIGNED,unfulfilled,4.2,7.1,2.9,163.64,0,none
+RIDE_13810,2026-12-09 08:50:09,hyderabad,8960a241a3fffff,HITEC City,CAP_1114,completed,4.4,6.4,2.0,210.75,12.5,none
+RIDE_13811,2026-12-09 08:51:48,bengaluru,89618925b7fffff,Bellandur,UNASSIGNED,unfulfilled,7.5,10.2,2.7,74.7,0,none
+RIDE_13812,2026-12-09 08:53:30,hyderabad,8960a241a3fffff,HITEC City,UNASSIGNED,unfulfilled,9.2,10.9,1.7,84.79,0,none
+RIDE_13813,2026-12-09 08:55:27,hyderabad,8960a241b7fffff,Gachibowli,CAP_1143,completed,9.4,13.0,3.6,173.12,13.8,none
+RIDE_13814,2026-12-09 08:56:45,hyderabad,8960a241a3fffff,HITEC City,UNASSIGNED,unfulfilled,5.7,9.8,4.1,137.89,0,none
+RIDE_13816,2026-12-09 08:58:26,bengaluru,89618925d3fffff,Indiranagar,UNASSIGNED,unfulfilled,4.8,8.9,4.1,190.66,0,none
+RIDE_13817,2026-12-09 09:00:01,bengaluru,89618925a3fffff,Koramangala,CAP_1046,cancelled_captain,9.0,10.6,1.6,232.93,6.4,rider_changed_mind
+RIDE_13818,2026-12-09 09:02:19,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1150,cancelled_captain,6.9,9.9,3.0,56.57,9.3,dry_zone
+RIDE_13819,2026-12-09 09:03:07,bengaluru,89618925c3fffff,ITPL,CAP_1058,completed,6.3,9.2,2.9,143.42,17.6,none
+RIDE_13820,2026-12-09 09:05:04,bengaluru,89618925c3fffff,ITPL,CAP_1044,cancelled_rider,8.4,10.4,2.0,119.27,14.2,unfavorable_dest
+RIDE_13821,2026-12-09 09:06:15,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1072,cancelled_rider,8.5,10.2,1.7,108.13,5.8,high_eta
+RIDE_13822,2026-12-09 09:07:52,bengaluru,89618925d3fffff,Indiranagar,CAP_1092,completed,7.2,11.2,4.0,214.18,4.4,none
+RIDE_13823,2026-12-09 09:09:47,hyderabad,8960a241a3fffff,HITEC City,CAP_1111,completed,5.9,10.9,5.0,155.07,12.3,none
+RIDE_13825,2026-12-09 09:10:59,hyderabad,8960a241a3fffff,HITEC City,CAP_1016,completed,7.9,12.5,4.6,48.61,5.6,none
+RIDE_13826,2026-12-09 09:13:02,hyderabad,8960a241a3fffff,HITEC City,CAP_1055,cancelled_captain,6.6,12.2,5.6,49.92,4.3,none
+RIDE_13827,2026-12-09 09:14:31,hyderabad,8960a241c3fffff,Madhapur,CAP_1035,completed,8.9,14.0,5.1,231.51,12.9,none
+RIDE_13828,2026-12-09 09:15:35,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1045,cancelled_rider,3.9,8.4,4.5,54.1,16.9,none
+RIDE_13829,2026-12-09 09:16:04,bengaluru,89618925c3fffff,ITPL,CAP_1030,completed,9.4,13.7,4.3,107.73,4.4,none
+RIDE_13830,2026-12-09 09:17:21,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1065,completed,8.2,9.0,0.8,95.0,5.1,none
+RIDE_13831,2026-12-09 09:19:23,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1052,cancelled_rider,7.1,11.8,4.7,85.67,4.3,none
+RIDE_13832,2026-12-09 09:20:29,bengaluru,89618925a3fffff,Koramangala,CAP_1070,cancelled_rider,7.1,8.1,1.0,301.51,9.8,high_eta
+RIDE_13833,2026-12-09 09:21:16,hyderabad,8960a241b7fffff,Gachibowli,CAP_1150,cancelled_captain,4.5,9.5,5.0,200.23,18.4,none
+RIDE_13834,2026-12-09 09:23:28,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1109,cancelled_captain,4.2,7.3,3.1,171.91,16.6,N/A
+RIDE_13835,2026-12-09 09:25:29,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1023,completed,5.9,11.5,5.6,81.73,8.3,none
+RIDE_13836,2026-12-09 09:27:32,hyderabad,8960a241c3fffff,Madhapur,CAP_1173,completed,9.2,13.1,3.9,225.38,19.2,none
+RIDE_13837,2026-12-09 09:29:32,bengaluru,89618925c3fffff,ITPL,CAP_1082,completed,6.5,12.5,6.0,153.32,3.5,none
+RIDE_13838,2026-12-09 09:31:37,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1091,cancelled_rider,5.4,8.2,2.8,150.0,15.1,rider_changed_mind
+RIDE_13839,2026-12-09 09:32:19,bengaluru,89618925d3fffff,Indiranagar,CAP_1041,completed,9.7,14.3,4.6,56.65,3.3,none
+RIDE_13840,2026-12-09 09:33:21,bengaluru,89618925a3fffff,Koramangala,CAP_1023,cancelled_rider,8.2,12.1,3.9,161.73,11.7,none
+RIDE_13841,2026-12-09 09:35:46,bengaluru,89618925a3fffff,Koramangala,CAP_1106,completed,3.5,5.5,2.0,180.54,2.5,none
+RIDE_13842,2026-12-09 09:37:00,bengaluru,89618925a3fffff,Koramangala,CAP_1023,cancelled_rider,6.9,7.7,0.8,111.28,7.5,none
+RIDE_13843,2026-12-09 09:38:07,delhi_ncr,893da112b7fffff,Connaught Place,UNASSIGNED,cancelled_captain,10.0,15.6,5.6,183.53,0,low_fare
+RIDE_13844,2026-12-09 09:40:04,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1030,completed,6.7,8.8,2.1,53.76,6.7,none
+RIDE_13845,2026-12-09 09:42:15,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1090,completed,10.0,15.0,5.0,118.59,8.9,none
+RIDE_13846,2026-12-09 09:43:17,bengaluru,89618925a3fffff,Koramangala,CAP_1082,completed,5.9,5.9,0.0,176.41,19.5,none
+RIDE_13847,2026-12-09 09:43:44,bengaluru,89618925b7fffff,Bellandur,UNASSIGNED,unfulfilled,3.4,4.8,1.4,78.16,0,none
+RIDE_13848,2026-12-09 09:44:56,bengaluru,89618925b7fffff,Bellandur,CAP_1064,cancelled_captain,7.7,13.2,5.5,95.0,3.7,rider_changed_mind
+RIDE_13849,2026-12-09 09:45:57,bengaluru,89618925d3fffff,Indiranagar,CAP_1147,cancelled_captain,4.8,8.0,3.2,197.36,14.7,rider_changed_mind
+RIDE_13850,2026-12-09 09:48:15,hyderabad,8960a241a3fffff,HITEC City,CAP_1019,completed,8.4,10.8,2.4,227.53,15.8,none
+RIDE_13851,2026-12-09 09:50:23,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1170,completed,8.5,13.1,4.6,180.78,15.1,none
+RIDE_13852,2026-12-09 09:51:30,bengaluru,89618925b7fffff,Bellandur,UNASSIGNED,unfulfilled,4.4,7.9,3.5,206.22,0,none
+RIDE_13854,2026-12-09 09:54:06,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1065,cancelled_captain,5.7,10.3,4.6,95.0,16.8,low_fare
+RIDE_13855,2026-12-09 09:56:20,bengaluru,89618925d3fffff,Indiranagar,CAP_1103,cancelled_rider,5.9,9.9,4.0,106.22,18.8,high_eta
+RIDE_13857,2026-12-09 09:59:00,bengaluru,89618925a3fffff,Koramangala,UNASSIGNED,unfulfilled,6.0,7.7,1.7,197.91,0,none
+RIDE_13858,2026-12-09 10:00:42,bengaluru,89618925a3fffff,Koramangala,CAP_1053,cancelled_captain,2.8,6.9,4.1,127.04,9.5,N/A
+RIDE_13859,2026-12-09 10:02:43,bengaluru,89618925c3fffff,ITPL,CAP_1102,completed,9.6,14.0,4.4,94.77,20.0,none
+RIDE_13860,2026-12-09 10:03:57,bengaluru,89618925a3fffff,Koramangala,CAP_1135,completed,3.6,4.3,0.7,221.6,6.5,none
+RIDE_13861,2026-12-09 10:05:05,bengaluru,89618925a3fffff,Koramangala,CAP_1061,completed,7.0,11.6,4.6,204.38,3.7,none
+RIDE_13862,2026-12-09 10:06:15,bengaluru,89618925c3fffff,ITPL,CAP_1141,completed,4.2,7.6,3.4,95.0,5.5,none
+RIDE_13863,2026-12-09 10:07:05,bengaluru,89618925b7fffff,Bellandur,UNASSIGNED,unfulfilled,4.2,6.5,2.3,107.54,0,none
+RIDE_13864,2026-12-09 10:08:37,hyderabad,8960a241a3fffff,HITEC City,CAP_1171,completed,3.9,5.5,1.6,250.76,10.4,none
+RIDE_13865,2026-12-09 10:10:44,hyderabad,8960a241c3fffff,Madhapur,CAP_1100,cancelled_rider,5.0,7.5,2.5,257.74,12.7,low_fare
+RIDE_13866,2026-12-09 10:12:37,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1027,completed,4.4,6.4,2.0,111.81,14.6,none
+RIDE_13867,2026-12-09 10:13:31,bengaluru,89618925a3fffff,Koramangala,CAP_1134,completed,4.4,9.9,5.5,232.44,18.9,none
+RIDE_13868,2026-12-09 10:15:42,hyderabad,8960a241b7fffff,Gachibowli,CAP_1143,completed,9.2,10.7,1.5,167.96,16.0,none
+RIDE_13869,2026-12-09 10:16:14,bengaluru,89618925a3fffff,Koramangala,CAP_1027,completed,5.8,9.9,4.1,289.43,7.5,none
+RIDE_13870,2026-12-09 10:17:39,bengaluru,89618925b7fffff,Bellandur,CAP_1141,completed,4.9,7.3,2.4,203.0,11.5,none
+RIDE_13871,2026-12-09 10:18:40,hyderabad,8960a241c3fffff,Madhapur,CAP_1079,completed,4.9,9.9,5.0,78.55,10.6,none
+RIDE_13872,2026-12-09 10:20:42,hyderabad,8960a241a3fffff,HITEC City,CAP_1148,completed,8.5,11.1,2.6,77.09,2.4,none
+RIDE_13873,2026-12-09 10:22:57,bengaluru,89618925a3fffff,Koramangala,CAP_1075,completed,9.3,13.6,4.3,192.43,14.0,none
+RIDE_13874,2026-12-09 10:24:09,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1054,cancelled_rider,8.9,13.6,4.7,211.18,8.0,low_fare
+RIDE_13875,2026-12-09 10:26:07,delhi_ncr,893da112a3fffff,CyberHub,CAP_1080,cancelled_captain,9.4,12.6,3.2,70.65,9.5,high_eta
+RIDE_13876,2026-12-09 10:26:56,hyderabad,8960a241c3fffff,Madhapur,CAP_1112,cancelled_captain,4.3,7.7,3.4,60.06,17.5,unfavorable_dest
+RIDE_13877,2026-12-09 10:27:46,bengaluru,89618925d3fffff,Indiranagar,CAP_1157,completed,6.7,10.3,3.6,176.57,4.9,none
+RIDE_13878,2026-12-09 10:28:31,hyderabad,8960a241c3fffff,Madhapur,CAP_1066,cancelled_captain,4.7,6.5,1.8,274.42,13.1,none
+RIDE_13879,2026-12-09 10:29:46,delhi_ncr,893da112a3fffff,CyberHub,CAP_1119,cancelled_captain,4.2,4.2,0.0,117.05,10.2,low_fare
+RIDE_13880,2026-12-09 10:30:00,hyderabad,8960a241b7fffff,Gachibowli,CAP_1106,cancelled_rider,5.1,10.5,5.4,44.16,14.6,low_fare
+RIDE_13881,2026-12-09 10:31:04,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1100,completed,3.9,9.1,5.2,124.03,5.1,none
+RIDE_13882,2026-12-09 10:32:44,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1112,completed,8.9,12.1,3.2,86.66,6.5,none
+RIDE_13883,2026-12-09 10:33:00,bengaluru,89618925d3fffff,Indiranagar,CAP_1170,completed,6.7,9.2,2.5,136.33,11.0,none
+RIDE_13884,2026-12-09 10:36:00,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1098,completed,8.6,12.0,3.4,217.27,19.9,none
+RIDE_13885,2026-12-09 10:36:30,hyderabad,8960a241c3fffff,Madhapur,CAP_1111,cancelled_rider,9.6,12.8,3.2,170.99,18.7,rider_changed_mind
+RIDE_13886,2026-12-09 10:37:23,delhi_ncr,893da112b7fffff,Connaught Place,CAP_1017,completed,4.8,10.0,5.2,155.89,9.5,none
+RIDE_13887,2026-12-09 10:38:52,bengaluru,89618925b7fffff,Bellandur,CAP_1078,completed,9.3,13.9,4.6,97.43,4.9,none
+RIDE_13888,2026-12-09 10:39:00,hyderabad,8960a241a3fffff,HITEC City,CAP_1058,completed,7.2,11.6,4.4,52.68,8.6,none
+RIDE_13889,2026-12-09 10:41:00,bengaluru,89618925d3fffff,Indiranagar,CAP_1007,completed,7.1,8.6,1.5,277.18,13.2,none
+RIDE_13890,2026-12-09 10:42:48,hyderabad,8960a241a3fffff,HITEC City,CAP_1180,completed,3.6,6.7,3.1,107.8,18.8,none
+RIDE_13891,2026-12-09 10:43:50,delhi_ncr,893da112a3fffff,CyberHub,CAP_1079,cancelled_rider,6.2,11.7,5.5,231.68,2.4,N/A
+RIDE_13892,2026-12-09 10:45:20,delhi_ncr,893da112a3fffff,CyberHub,UNASSIGNED,unfulfilled,5.3,5.9,0.6,184.21,0,none
+RIDE_13893,2026-12-09 10:45:56,hyderabad,8960a241a3fffff,HITEC City,CAP_1054,completed,3.9,6.8,2.9,144.97,2.7,none
+RIDE_13894,2026-12-09 10:47:21,bengaluru,89618925c3fffff,ITPL,CAP_1085,completed,6.0,8.5,2.5,207.88,16.2,none
+RIDE_13895,2026-12-09 10:48:00,delhi_ncr,893da112c3fffff,Noida Sec 62,UNASSIGNED,unfulfilled,4.3,8.4,4.1,208.64,0,none
+RIDE_13896,2026-12-09 10:49:20,bengaluru,89618925d3fffff,Indiranagar,CAP_1105,completed,6.9,10.1,3.2,42.32,8.2,none
+RIDE_13898,2026-12-09 10:53:04,bengaluru,89618925c3fffff,ITPL,CAP_1051,completed,6.4,9.6,3.2,113.18,18.7,none
+RIDE_13899,2026-12-09 10:55:07,bengaluru,89618925d3fffff,Indiranagar,CAP_1120,completed,3.6,5.5,1.9,45.76,15.9,none
+RIDE_13900,2026-12-09 10:56:44,bengaluru,89618925d3fffff,Indiranagar,CAP_1149,completed,7.3,11.7,4.4,173.65,17.0,none
+RIDE_13901,2026-12-09 10:59:00,bengaluru,89618925b7fffff,Bellandur,CAP_1139,completed,5.2,5.6,0.4,143.88,3.6,none
+RIDE_13902,2026-12-09 11:00:53,bengaluru,89618925b7fffff,Bellandur,CAP_1015,completed,3.9,6.9,3.0,205.09,12.3,none
+RIDE_13903,2026-12-09 11:02:00,hyderabad,8960a241b7fffff,Gachibowli,CAP_1150,cancelled_rider,7.5,7.8,0.3,66.08,10.9,none
+RIDE_13904,2026-12-09 11:04:46,delhi_ncr,893da112c3fffff,Noida Sec 62,CAP_1001,cancelled_captain,6.9,9.6,2.7,122.87,16.2,low_fare
